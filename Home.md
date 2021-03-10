@@ -9,4 +9,4 @@ The project is being built step by step.
 For now, no destructor have been added. Pages are not removed and navigation is very basic.
 - Speed area displays a fake EV value, incremented using the up button
 - Focal area displays a fake focale, incremented using the up button
-![](img/IMG_20210310_110802.jpg)
+![in progess](img/IMG_20210310_110802.jpg)
