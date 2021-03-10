@@ -10,3 +10,4 @@ For now, no destructor have been added. Pages are not removed and navigation is 
 - Speed area displays a fake EV value, incremented using the up button
 - Focal area displays a fake focale, incremented using the up button
 
+![](https://github.com/cboutelier/flashmeter/blob/621745295e89eb640e268e67a81efc6a8f370574/img/IMG_20210310_110802.jpg)
