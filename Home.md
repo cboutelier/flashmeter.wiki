@@ -6,8 +6,7 @@ Dimensions of the screen: 135x240px
 
 * EV for ISO 100 is calculated using (log10(luxValue) - log10(2.5)) / log10(2);
 * EV for ISO 200 = EV for ISO 100 + 1
-
-Couple aperture/speed is retrieved from an array of value using EV calculated for the current sensitivity.
+* Couple aperture/speed is retrieved from an array of value using EV calculated for the current sensitivity.
 
 # In progress
 The project is being built step by step.
