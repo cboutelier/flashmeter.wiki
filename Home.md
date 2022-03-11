@@ -13,5 +13,14 @@ The project is being built step by step.
 * For now, preferred aperture can be changed, corresponding speed is shown for measured light.
 * The array of couple aperture/speed needs to be completed.
 
+# PIN mapping
+* UP : 32
+* DOWN : 12
+* LEFT : 15
+* RIGHT: ?
+* MIDDLE : 13
+* SET : GND
+
+
 
 ![](https://github.com/cboutelier/flashmeter/blob/621745295e89eb640e268e67a81efc6a8f370574/img/IMG_20210310_110802.jpg)
